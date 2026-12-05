@@ -22,6 +22,9 @@ $H_0$: There isn't a difference between the amount of alcohol consumed and the r
 
 $H_A$: There is a difference between the amount of alcohol consumed and the row you're seated in.
 
+
+Alcohol consumed is a numerical variable and the row you're seated in is a categorical variable.
+
 ## you choose to sit in??
 I would choose to sit in the front row
 ## Now with ggplot - first select the basic data
