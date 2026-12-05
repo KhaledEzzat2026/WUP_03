@@ -23,7 +23,7 @@ $H_0$: There isn't a difference between the amount of alcohol consumed and the r
 $H_A$: There is a difference between the amount of alcohol consumed and the row you're seated in.
 
 ## you choose to sit in??
-
+I would choose to sit in the front row
 ## Now with ggplot - first select the basic data
 
 ```{r}
@@ -56,7 +56,19 @@ The numerical summary shows me that the people who sit in the back row are more 
 model1 <- aov(alcohol~Seat,data=davisdata)
 summary.aov(model1)
 ```
+The inferential test shows me that the P-value is below 0.05 which means that we can reject the null hypothesis and state that there is a difference in the row you sit in and the amount of alcohol you consume.
+
+```{r}
+plot(TukeyHSD(model1))
+```
+
+
+
+  The Tukey graph shows that there is no difference between the students who sit in the middle/front seats and the amount of alcohol they consume. However, it does show that there is a difference between the alcohol consumption and if you're seated in the front/middle/back rows.
+
 
 ## Conclusions
 
+
+  In conclusion, the question was if there was a difference in the amount of alcohol consumed and the row you're seated in. based on the ANOVA test, we got a p-value below 0.05 which means we can reject the hypothesis. Looking at the graph and the numerical summary, We can see that the back row drinks more alcohol than any other row and that there is a difference in the amount of alcohol consumed, however this doesn't mean that sitting in that row means you'll drink more.
 
