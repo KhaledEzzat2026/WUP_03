@@ -48,6 +48,8 @@ basicCN + geom_boxplot()
 favstats(alcohol~Seat,data=davisdata)
 ```
 
+The numerical summary shows me that the people who sit in the back row are more likely to drink alcohol with a max amount at 55 mL and the average is 9.6 mL. The ones un the front are least like to drink alcohol with one a max amount at 20 mL and the average being 1.8 mL. the ones in the middle are going to drink a little bit of alcohol with a max amount at 35 mL and the average being around 3.2 mL
+
 ## Inferential Tests
 
 ```{r}
